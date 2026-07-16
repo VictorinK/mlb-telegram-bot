@@ -128,7 +128,7 @@ If the project uses an ASGI server or alternative runner, follow the invocation 
 - The pitcher comparison command and Telegram bot experience to help users compare stats of starting MLB pitchers through the command line or Telegram bot.
 
 ### Upcoming
-- Adding Odd from the API for betting
+- Adding Odd from the API for betting 
 - Add a UI using Streamlit or a Django/React interface to provide visual charts and other GUI components.
 - Add pitcher vs. batter comparison.
 - Add historical data fetching for a machine learning model to support game and player prop predictions.
