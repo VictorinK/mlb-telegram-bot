@@ -115,11 +115,18 @@ Start the bot with:
 python main.py
 ```
 
+or
+
+```bash
+uv run main.py
+```
+
+
 If the project uses an ASGI server or alternative runner, follow the invocation in `pyproject.toml` or project docs.
 
 ## Data
 
-`pitcher_database.csv` contains pitcher records used by `mlb_interface.py`. Update the CSV with caution and keep a backup.
+`pitcher_database.csv` contains pitcher records used by `mlb_interface.py`. Update the CSV with caution and before each run.
 
 ## Roadmap
 
